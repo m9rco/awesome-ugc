@@ -141,6 +141,7 @@ UGC 创作者的痛点不是"缺工具"，而是三件事：
 | [奥拉星 H5（免下载网页版）](https://aola.100bt.com/h5) | 平台与官方文档 | — | 《奥拉星》HTML5 版入口，浏览器即点即玩，替代原 Flash 客户端。 |
 | [奥拉星 官方网站（百田/百奥游戏）](https://aola.100bt.com) | 平台与官方文档 | — | 广州百田《奥拉星》页游官方门户，含亚比大全、练级与秘籍心得栏目。 |
 | [奥拉星官网投稿说明](https://aola.100bt.com/zixun/167753.html) | 教程与学习路径 | — | 官方投稿指引：可投稿体裁、图文与视频投稿渠道、审核与采纳规则，长期维护。 |
+| [奥拉星二周年同人创作大赛](https://www.100bt.com/alx/act/zt-znq2021) | 创作者计划与变现 | — | 官方同人创作大赛规则：原创与禁止盗用、投稿与评选方式、官方宣传使用权及作者永久署名权。 |
 | [奥拉星手游六周年「伊乐头像创作征集」](https://www.100bt.com/alx/320287/) | 创作者计划与变现 | — | 官方头像创作征集规则：原创与 AI 生成内容限制、入选作品知识产权归属说明。 |
 | [4399 奥拉星专区](https://www.4399.com/flash/35538.htm) | 社区与交流 | — | 4399 奥拉星专题，聚合小游戏、亚比大全、攻略秘籍与视频。 |
 | [奥拉星 TapTap 官方页](https://www.taptap.cn/app/84327) | 社区与交流 | — | 奥拉星手游 TapTap 官方下载与社区页，含攻略、评价与版本更新记录。 |
@@ -158,6 +159,9 @@ UGC 创作者的痛点不是"缺工具"，而是三件事：
 | [迷你世界 官方网站](https://www.mini1.cn) | 平台与官方文档 | — | 《迷你世界》官网，PC/移动端下载与创作入口，国内头部沙盒 UGC 平台。 |
 | [Map Developer Guide（地图开发者指南）](https://wiki.miniworldgame.com/developer_center:developer_editor:map_developer_guide) | 教程与学习路径 | — | 官方地图制作规范：地图尺寸、字体与 UI 适配、排行榜及多语言文本的落地约束。 |
 | [Mini World: CREATA 官方 Wiki（国际版）](https://wiki.miniworldgame.com/) | 教程与学习路径 | — | 迷你世界国际版官方 Wiki 首页，汇总开发者中心、地图编辑与玩法创作文档入口。 |
+| [Script Page（Mini World CREATA Wiki）](https://wiki.miniworldgame.com/developer_center:developer_editor:script) | 教程与学习路径 | — | 官方 CREATA Wiki 脚本页：Lua 课程、API 事件与类、血条与 UI 动效等实操教程索引。 |
+| [基础学习案例（开发者脚本帮助文档）](https://developers.mini1.cn/wiki/newcom_play.html) | 教程与学习路径 | — | 官方脚本案例集：函数创建、事件注册、传送队友、储物箱存取与定时器等可复用代码示例。 |
+| [脚本是怎么运行的？（开发者脚本帮助文档）](https://developers.mini1.cn/wiki/getting-started.html) | 教程与学习路径 | — | 官方开发者脚本文档：Lua 基础、事件驱动机制与 Game.Start / Player.ClickBlock 等事件注册用法。 |
 | [迷你世界开发者学院：地图制作流程](https://dev-wiki.mini1.cn/courses/article/955) | 教程与学习路径 | — | 官方课程，从下载 PC 版、申请开发者到场景搭建/插件/触发器/商业化全流程教学。 |
 | [迷你世界 官方活动（创作赛事）](https://www.mini1.cn/news_list/activity.html) | 创作者计划与变现 | — | 官方活动集中入口：高校游戏创作挑战赛、绘画创作赛等创作赛事与激励公告。 |
 | [迷你世界商业化教程（海外站）](https://www.miniworldgame.com/zh-hant/news/46) | 创作者计划与变现 | — | 官方商业化指南：开发者权益与申请通道、开发者商店售卖、触发器广告与提现规则。 |
@@ -195,6 +199,7 @@ B站 / 抖音 / 小红书 / TikTok 的社区规则与 AIGC 标识要求——作
 | [小红书创作服务平台](https://creator.xiaohongshu.com/) | 平台与官方文档 | — | 小红书官方创作者后台入口：笔记发布、创作灵感与数据复盘，需登录使用。 |
 | [抖音创作者中心](https://creator.douyin.com/) | 平台与官方文档 | — | 抖音官方创作者后台入口：作品管理、数据看板与创作权益，需登录使用。 |
 | [视频号助手](https://channels.weixin.qq.com/) | 平台与官方文档 | — | 微信视频号官方创作者后台：内容管理、直播推流、数据中心与变现权益，需登录使用。 |
+| [微信视频号·如何制作上传视频号特效？](https://findeross.weixin.qq.com/cgi-bin/mmfindernodelivecrmwebbroker-bin/helper-center/pages/AXHPeGAsBuaaRs1G) | 教程与学习路径 | — | 官方规则中心：特效模板制作与上传入口，指向视频号特效开放平台指南及特效审核规则。 |
 | [微信视频号·视频号助手使用指南](https://findeross.weixin.qq.com/cgi-bin/mmfindernodelivecrmwebbroker-bin/helper-center/pages/CFop5MyQaj10zRco) | 教程与学习路径 | — | 官方使用指南：登录与运营者权限、定时发表、合集管理、原创声明与数据中心操作路径。 |
 | [bilibili 社区公约](https://member.bilibili.com/studio/convention?navhide=1) | 政策与合规 | — | B站社区公约与投稿规范，含自制/转载判定、创作声明与 AI 内容标识要求。 |
 | [TikTok Community Guidelines](https://www.tiktok.com/community-guidelines) | 政策与合规 | — | TikTok 社区规则，覆盖内容安全、未成年人保护、AI 生成内容与商业内容披露要求。 |
@@ -317,11 +322,11 @@ B站 / 抖音 / 小红书 / TikTok 的社区规则与 AIGC 标识要求——作
 ## 数据与统计
 
 <!-- STATS:BEGIN -->
-- 条目总数：**159**（收录时实测 HTTP 200：156）
-- 按平台：AI 工具链（跨平台） 34 · 生态横切面 31 · 蛋仔派对 20 · Roblox / 罗布乐思 20 · 元梦之星 17 · 发布与分发渠道 10 · 迷你世界 10 · 我的世界 9 · 奥拉星 8
-- 按类别：开源项目 25 · 教程与学习路径 19 · 社区与交流 18 · 平台与官方文档 17 · 政策与合规 17 · 素材与资源库 16 · 创作者计划与变现 13 · 美术与建模 10 · 数据与选品 9 · 编辑器与开发工具 9 · AI 提效工具 6
-- 数据文件：`data/catalog.json`（schema v1，更新于 2026-11-23）
-- 报告生成时间：2026-11-23
+- 条目总数：**164**（收录时实测 HTTP 200：161）
+- 按平台：AI 工具链（跨平台） 34 · 生态横切面 31 · 蛋仔派对 20 · Roblox / 罗布乐思 20 · 元梦之星 17 · 迷你世界 13 · 发布与分发渠道 11 · 奥拉星 9 · 我的世界 9
+- 按类别：开源项目 25 · 教程与学习路径 23 · 社区与交流 18 · 平台与官方文档 17 · 政策与合规 17 · 素材与资源库 16 · 创作者计划与变现 14 · 美术与建模 10 · 数据与选品 9 · 编辑器与开发工具 9 · AI 提效工具 6
+- 数据文件：`data/catalog.json`（schema v1，更新于 2026-11-30）
+- 报告生成时间：2026-11-30
 <!-- STATS:END -->
 
 ## 收录标准

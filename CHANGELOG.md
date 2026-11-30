@@ -16,6 +16,13 @@
 
 ### Added
 
+- **2026-11-30 周维护新增 5 条**（全部本机 curl 直连实测 200，`<title>` 取页面原文，访问日期 2026-11-30；补齐 mini_world / channels / aola_star 三个薄弱平台，与既有条目 URL 均不重复）：
+  - `developers-mini1-cn-wiki-getting-started-html` — 迷你世界开发者脚本帮助文档「脚本是怎么运行的？」（Lua 与事件注册机制），`https://developers.mini1.cn/wiki/getting-started.html`。
+  - `developers-mini1-cn-wiki-newcom-play-html` — 同站「基础学习案例」（可复用脚本代码示例），`https://developers.mini1.cn/wiki/newcom_play.html`。
+  - `wiki-miniworldgame-com-script` — Mini World: CREATA 官方 Wiki 脚本页（Lua 课程 / API 事件与类 / 实操教程索引），`https://wiki.miniworldgame.com/developer_center:developer_editor:script`。
+  - `findeross-weixin-qq-com-helper-center-effect-guide` — 微信官方规则中心「如何制作上传视频号特效？」（指向特效开放平台与审核规则），`https://findeross.weixin.qq.com/cgi-bin/mmfindernodelivecrmwebbroker-bin/helper-center/pages/AXHPeGAsBuaaRs1G`。
+  - `www-100bt-com-alx-act-zt-znq2021` — 奥拉星二周年同人创作大赛规则（原创要求、官方宣传使用权与作者永久署名权），`https://www.100bt.com/alx/act/zt-znq2021`。
+- **2026-11-30 链接体检**：159 条全量复测，149 ok / 10 反爬拦截（401/403/429）/ **0 DEAD**；无真实死链、无链接更新、无移除。剔除不合格候选：`channels.weixin.qq.com/effect/home`（HTTP 200 但静态 HTML 仅 32 字可读正文，纯 SPA 壳）、`support.weixin.qq.com` 创作者权益指南（无 `<title>`）、`miaojian.weixin.qq.com/creator/effect/web/landing-page`（标题为「服务调整公告」，服务已调整）、`wiki.miniworldgame.com/...:plugin`（DokuWiki「topic does not exist」空页）、`www.gov.cn/zhengce/202311/content_6917778.htm`（《生成式人工智能服务管理暂行办法》与既有 `cac.gov.cn` 条目重复）、`www.100bt.com/alx/activity/themesong/wap`（正文含大量占位模板文字）。
 - **2026-11-23 周维护新增 5 条**（全部本机 curl 直连实测 200，`<title>` 取页面原文，访问日期 2026-11-23；覆盖 mini_world / aola_star / channels 三个薄弱平台）：
   - `wiki-miniworldgame-com` — Mini World: CREATA 官方 Wiki（国际版）首页，`https://wiki.miniworldgame.com/`。
   - `wiki-miniworldgame-com-map-developer-guide` — 官方地图开发者指南（尺寸/UI/字体/排行榜规范），`https://wiki.miniworldgame.com/developer_center:developer_editor:map_developer_guide`。
