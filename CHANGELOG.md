@@ -6,6 +6,9 @@
 
 ### Changed
 
+- 2026-12-07：`create-roblox-com-docs-production-monetization-developer-exc` 链接复核 create.roblox.com → create.roblox.com（URL 未变），周体检 DEAD 实为 `SSL UNEXPECTED_EOF_WHILE_READING` TLS 握手瞬时异常、非站点下线；curl 直连实测 200，保留官方 URL 并补 `verify_note`。
+- 2026-12-07：`mod-io` 链接复核 mod.io → mod.io（URL 未变），同上 TLS 误报；本机直连不可达但代理实测 200、`<title>`「Cross Platform Mod Support for Games - mod.io」与库内记录一致，保留官方 URL 并补 `verify_note`。
+
 - 2026-11-23：`create-roblox-com-store` 链接复核 create.roblox.com → create.roblox.com（URL 未变），周体检 DEAD 实为 `SSL UNEXPECTED_EOF_WHILE_READING` TLS 握手瞬时异常、非站点下线；curl 代理实测 200（301 至 /store/models）、直连重试亦曾 200，联网搜索确认仍为官方创作者商店入口，保留官方 URL 并补 `verify_note`。
 - 2026-11-23：`docs-neoforged-net-docs-resources` 链接复核 docs.neoforged.net → docs.neoforged.net（URL 未变），同上 TLS 误报；curl 代理实测 200、`<title>`「Resources | NeoForged docs」与库内记录一致，保留官方 URL 并补 `verify_note`。
 - 2026-11-16：`huggingface-co-briaai-rmbg-1-4` 链接复核 huggingface.co → huggingface.co（URL 未变），周体检 DEAD 实为 `SSL UNEXPECTED_EOF_WHILE_READING` TLS 握手瞬时异常、非站点下线；curl 代理实测 200、`<title>`「briaai/RMBG-1.4 · Hugging Face」与库内记录一致，保留官方 URL 并补 `verify_note`。
@@ -15,6 +18,13 @@
 - 目录条目数由 147 调整为 **145**。
 
 ### Added
+
+- **2026-12-07 周维护新增 4 条**（全部本机 curl 直连实测 200，`<title>` 取页面原文，访问日期 2026-12-07；聚焦 mini_world 薄弱平台的官方开发文档，与既有条目 URL 均不重复）：
+  - `dev-wiki-mini1-cn-ugc-wiki` — 迷你世界 UGC3.0 脚本 Wiki 首页（全模块接口索引），`https://dev-wiki.mini1.cn/ugc-wiki/`。此前 dev-wiki 仅 SPA 壳页不可复核，本次发现 `ugc-wiki/` 静态子站有真 title 与完整正文，可靠性已验证。
+  - `dev-wiki-mini1-cn-ugc-wiki-world-html` — 世界模块管理接口 World，`https://dev-wiki.mini1.cn/ugc-wiki/world.html`。
+  - `dev-wiki-mini1-cn-ugc-wiki-skybox-html` — 环境（天空盒）模块 Wiki，`https://dev-wiki.mini1.cn/ugc-wiki/data_files/skybox.html`。
+  - `wiki-miniworldgame-com-developer-center-documentation` — Developer Features（CREATA Wiki 开发者功能索引），`https://wiki.miniworldgame.com/developer_center:documentation`。
+  - 剔除不合格候选：`support.weixin.qq.com` 创作者激励计划与长视频原创活动规则页（200 但无 `<title>`）、`weixin.qq.com/cgi-bin/readtemplate?t=finder_author_rights_guide`（仅 123 字节空壳）、`channels.weixin.qq.com/assistant-support` 帮助页（标题为通用「帮助与反馈」无信息量）、`developers.weixin.qq.com` 社区介绍页（title 为空）、`aola.100bt.com/zixun/`（403）。
 
 - **2026-11-30 周维护新增 5 条**（全部本机 curl 直连实测 200，`<title>` 取页面原文，访问日期 2026-11-30；补齐 mini_world / channels / aola_star 三个薄弱平台，与既有条目 URL 均不重复）：
   - `developers-mini1-cn-wiki-getting-started-html` — 迷你世界开发者脚本帮助文档「脚本是怎么运行的？」（Lua 与事件注册机制），`https://developers.mini1.cn/wiki/getting-started.html`。
