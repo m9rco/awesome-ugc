@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "intro": "UGC 生态资源目录。每条 URL 均由父进程独立复核（curl 直连/代理 + 反爬墙链接经真实浏览器确认），记录状态码、页面标题与核验途径。",
   "platforms": [
     {
@@ -383,7 +383,8 @@
       "verified_via": "direct",
       "bot_wall": false,
       "source": "T1",
-      "added": "2026-10-28"
+      "added": "2026-10-28",
+      "verify_note": "2026-12-07: check_links urllib TLS 握手瞬时 EOF 误报，直连 curl 200，链接正常"
     },
     {
       "id": "create-roblox-com-talent",
@@ -2577,7 +2578,8 @@
       "verified_via": "proxy",
       "bot_wall": false,
       "source": "T4",
-      "added": "2026-10-28"
+      "added": "2026-10-28",
+      "verify_note": "2026-12-07: urllib TLS EOF 误报；直连不可达，代理 curl 200 且 title 与库内一致，链接正常"
     },
     {
       "id": "www-cac-gov-cn-2022-12-11-c-1672221949354811-htm",
@@ -3037,6 +3039,74 @@
       "bot_wall": false,
       "source": "T4",
       "added": "2026-11-30"
+    },
+    {
+      "id": "dev-wiki-mini1-cn-ugc-wiki",
+      "name": "迷你世界 UGC3.0 脚本 Wiki 首页",
+      "url": "https://dev-wiki.mini1.cn/ugc-wiki/",
+      "lang": "zh",
+      "platform": "mini_world",
+      "category": "tutorial",
+      "stage": null,
+      "license": null,
+      "summary": "官方 UGC3.0 脚本 Wiki 索引：快速入门、MOD 与组件介绍、各模块管理接口、触发器事件与进阶指南全目录。",
+      "http_status": 200,
+      "verified_title": "首页 | 迷你世界UGC3.0脚本Wiki",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T4",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "dev-wiki-mini1-cn-ugc-wiki-world-html",
+      "name": "世界模块管理接口 World（UGC3.0 脚本 Wiki）",
+      "url": "https://dev-wiki.mini1.cn/ugc-wiki/world.html",
+      "lang": "zh",
+      "platform": "mini_world",
+      "category": "tutorial",
+      "stage": null,
+      "license": null,
+      "summary": "官方脚本接口文档：World 模块的世界规则、地图标记、纹理与像素地图等管理接口的参数、返回值与 Lua 示例。",
+      "http_status": 200,
+      "verified_title": "世界模块管理接口 World | 开发者脚本帮助文档",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T4",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "dev-wiki-mini1-cn-ugc-wiki-skybox-html",
+      "name": "环境（天空盒）模块 Wiki（UGC3.0 脚本 Wiki）",
+      "url": "https://dev-wiki.mini1.cn/ugc-wiki/data_files/skybox.html",
+      "lang": "zh",
+      "platform": "mini_world",
+      "category": "tutorial",
+      "stage": null,
+      "license": null,
+      "summary": "官方环境模块接口文档：重力设置、天气与天空盒控制、生物生成密度等世界规则调整接口及 Lua 示例。",
+      "http_status": 200,
+      "verified_title": "环境（天空盒）模块 Wiki —— 迷你世界 | 迷你世界UGC3.0脚本Wiki",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T4",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "wiki-miniworldgame-com-developer-center-documentation",
+      "name": "Developer Features（Mini World CREATA Wiki）",
+      "url": "https://wiki.miniworldgame.com/developer_center:documentation",
+      "lang": "en",
+      "platform": "mini_world",
+      "category": "tutorial",
+      "stage": null,
+      "license": null,
+      "summary": "官方 CREATA Wiki 开发者功能索引：变量、新/旧触发器系统、脚本系统与 UI 编辑器等开发文档入口。",
+      "http_status": 200,
+      "verified_title": "Developer Features [WIKI - Mini World: CREATA]",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T4",
+      "added": "2026-12-07"
     }
   ]
 }

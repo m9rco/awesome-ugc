@@ -157,11 +157,15 @@ UGC 创作者的痛点不是"缺工具"，而是三件事：
 | 名称 | 类别 | 工序 | 说明 |
 | --- | --- | --- | --- |
 | [迷你世界 官方网站](https://www.mini1.cn) | 平台与官方文档 | — | 《迷你世界》官网，PC/移动端下载与创作入口，国内头部沙盒 UGC 平台。 |
+| [Developer Features（Mini World CREATA Wiki）](https://wiki.miniworldgame.com/developer_center:documentation) | 教程与学习路径 | — | 官方 CREATA Wiki 开发者功能索引：变量、新/旧触发器系统、脚本系统与 UI 编辑器等开发文档入口。 |
 | [Map Developer Guide（地图开发者指南）](https://wiki.miniworldgame.com/developer_center:developer_editor:map_developer_guide) | 教程与学习路径 | — | 官方地图制作规范：地图尺寸、字体与 UI 适配、排行榜及多语言文本的落地约束。 |
 | [Mini World: CREATA 官方 Wiki（国际版）](https://wiki.miniworldgame.com/) | 教程与学习路径 | — | 迷你世界国际版官方 Wiki 首页，汇总开发者中心、地图编辑与玩法创作文档入口。 |
 | [Script Page（Mini World CREATA Wiki）](https://wiki.miniworldgame.com/developer_center:developer_editor:script) | 教程与学习路径 | — | 官方 CREATA Wiki 脚本页：Lua 课程、API 事件与类、血条与 UI 动效等实操教程索引。 |
+| [世界模块管理接口 World（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/world.html) | 教程与学习路径 | — | 官方脚本接口文档：World 模块的世界规则、地图标记、纹理与像素地图等管理接口的参数、返回值与 Lua 示例。 |
 | [基础学习案例（开发者脚本帮助文档）](https://developers.mini1.cn/wiki/newcom_play.html) | 教程与学习路径 | — | 官方脚本案例集：函数创建、事件注册、传送队友、储物箱存取与定时器等可复用代码示例。 |
+| [环境（天空盒）模块 Wiki（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/data_files/skybox.html) | 教程与学习路径 | — | 官方环境模块接口文档：重力设置、天气与天空盒控制、生物生成密度等世界规则调整接口及 Lua 示例。 |
 | [脚本是怎么运行的？（开发者脚本帮助文档）](https://developers.mini1.cn/wiki/getting-started.html) | 教程与学习路径 | — | 官方开发者脚本文档：Lua 基础、事件驱动机制与 Game.Start / Player.ClickBlock 等事件注册用法。 |
+| [迷你世界 UGC3.0 脚本 Wiki 首页](https://dev-wiki.mini1.cn/ugc-wiki/) | 教程与学习路径 | — | 官方 UGC3.0 脚本 Wiki 索引：快速入门、MOD 与组件介绍、各模块管理接口、触发器事件与进阶指南全目录。 |
 | [迷你世界开发者学院：地图制作流程](https://dev-wiki.mini1.cn/courses/article/955) | 教程与学习路径 | — | 官方课程，从下载 PC 版、申请开发者到场景搭建/插件/触发器/商业化全流程教学。 |
 | [迷你世界 官方活动（创作赛事）](https://www.mini1.cn/news_list/activity.html) | 创作者计划与变现 | — | 官方活动集中入口：高校游戏创作挑战赛、绘画创作赛等创作赛事与激励公告。 |
 | [迷你世界商业化教程（海外站）](https://www.miniworldgame.com/zh-hant/news/46) | 创作者计划与变现 | — | 官方商业化指南：开发者权益与申请通道、开发者商店售卖、触发器广告与提现规则。 |
@@ -322,11 +326,11 @@ B站 / 抖音 / 小红书 / TikTok 的社区规则与 AIGC 标识要求——作
 ## 数据与统计
 
 <!-- STATS:BEGIN -->
-- 条目总数：**164**（收录时实测 HTTP 200：161）
-- 按平台：AI 工具链（跨平台） 34 · 生态横切面 31 · 蛋仔派对 20 · Roblox / 罗布乐思 20 · 元梦之星 17 · 迷你世界 13 · 发布与分发渠道 11 · 奥拉星 9 · 我的世界 9
-- 按类别：开源项目 25 · 教程与学习路径 23 · 社区与交流 18 · 平台与官方文档 17 · 政策与合规 17 · 素材与资源库 16 · 创作者计划与变现 14 · 美术与建模 10 · 数据与选品 9 · 编辑器与开发工具 9 · AI 提效工具 6
-- 数据文件：`data/catalog.json`（schema v1，更新于 2026-11-30）
-- 报告生成时间：2026-11-30
+- 条目总数：**168**（收录时实测 HTTP 200：165）
+- 按平台：AI 工具链（跨平台） 34 · 生态横切面 31 · 蛋仔派对 20 · Roblox / 罗布乐思 20 · 元梦之星 17 · 迷你世界 17 · 发布与分发渠道 11 · 奥拉星 9 · 我的世界 9
+- 按类别：教程与学习路径 27 · 开源项目 25 · 社区与交流 18 · 平台与官方文档 17 · 政策与合规 17 · 素材与资源库 16 · 创作者计划与变现 14 · 美术与建模 10 · 数据与选品 9 · 编辑器与开发工具 9 · AI 提效工具 6
+- 数据文件：`data/catalog.json`（schema v1，更新于 2026-12-07）
+- 报告生成时间：2026-12-07
 <!-- STATS:END -->
 
 ## 收录标准
