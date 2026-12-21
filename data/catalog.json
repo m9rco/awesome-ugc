@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-21",
   "intro": "UGC 生态资源目录。每条 URL 均由父进程独立复核（curl 直连/代理 + 反爬墙链接经真实浏览器确认），记录状态码、页面标题与核验途径。",
   "platforms": [
     {
@@ -401,7 +401,8 @@
       "verified_via": "browser (title normalized)",
       "bot_wall": false,
       "source": "T1",
-      "added": "2026-10-28"
+      "added": "2026-10-28",
+      "verify_note": "2026-12-21 周体检 DEAD 为 SSL UNEXPECTED_EOF_WHILE_READING（TLS 握手瞬时异常，非站点下线）；curl -L 直连 301 至 devforum.roblox.com/c/collaboration/81、代理实测最终 200、标题「Latest Collaboration topics - Developer Forum | Roblox」；联网搜索确认 create.roblox.com/talent 仍是 Roblox 官方 Talent Hub / Collaboration 入口（官方文档 2026 年仍引用 talent.roblox.com，该域名 301 回本 URL），URL 未变，保留官方链接"
     },
     {
       "id": "create-roblox-com-docs-studio",
@@ -1477,7 +1478,7 @@
       "bot_wall": false,
       "source": "T4",
       "added": "2026-10-28",
-      "verify_note": "2026-11-23 周体检 DEAD 为 SSL UNEXPECTED_EOF_WHILE_READING（TLS 握手瞬时异常，非站点下线）；curl 代理实测 200 且 <title>「Resources | NeoForged docs」与库内记录一致，联网搜索确认官方 Resources 文档仍在，URL 未变，保留官方链接"
+      "verify_note": "2026-11-23 周体检 DEAD 为 SSL UNEXPECTED_EOF_WHILE_READING（TLS 握手瞬时异常，非站点下线）；curl 代理实测 200 且 <title>「Resources | NeoForged docs」与库内记录一致，联网搜索确认官方 Resources 文档仍在，URL 未变，保留官方链接；2026-12-21 周体检再次 DEAD（RemoteDisconnected，TLS 握手瞬时异常），curl 代理 -L 实测 200、<title>「Resources | NeoForged docs」与库内一致，URL 未变，保留官方链接"
     },
     {
       "id": "www-tiktok-com-community-guidelines",
@@ -1748,7 +1749,8 @@
       "source": "T5",
       "added": "2026-10-28",
       "stars": 7250,
-      "last_push": "2026-10-26"
+      "last_push": "2026-10-26",
+      "verify_note": "2026-12-21 周体检 DEAD 为 SSL UNEXPECTED_EOF_WHILE_READING（TLS 握手瞬时异常，非站点下线）；curl 直连实测 200、<title>「GitHub - kohya-ss/sd-scripts · GitHub」与库内记录一致，URL 未变，保留官方链接"
     },
     {
       "id": "github-com-guoyww-animatediff",
@@ -2202,7 +2204,8 @@
       "verified_via": "proxy",
       "bot_wall": false,
       "source": "T6",
-      "added": "2026-10-28"
+      "added": "2026-10-28",
+      "verify_note": "2026-12-21 周体检 DEAD 为 SSL UNEXPECTED_EOF_WHILE_READING（TLS 握手瞬时异常，非站点下线）；curl 代理实测 200、<title>「Google Trends」与库内记录一致，URL 未变，保留官方链接"
     },
     {
       "id": "www-questmobile-com-cn",
@@ -2425,7 +2428,8 @@
       "verified_via": "browser (title normalized)",
       "bot_wall": true,
       "source": "T6",
-      "added": "2026-10-28"
+      "added": "2026-10-28",
+      "verify_note": "2026-12-21 周体检 DEAD 实为本机 TLS 握手瞬时异常误报，curl 直连/代理均返回 401 反爬盾（Checking your browser before accessing unsplash.com），与库内 bot_wall=true/http_status=401 一致，非站点下线，URL 未变，保留官方链接"
     },
     {
       "id": "commons-wikimedia-org-wiki-main-page",
@@ -2715,7 +2719,8 @@
       "verified_via": "proxy",
       "bot_wall": false,
       "source": "T4",
-      "added": "2026-10-28"
+      "added": "2026-10-28",
+      "verify_note": "2026-12-21 周体检 DEAD 为 SSL UNEXPECTED_EOF_WHILE_READING（TLS 握手瞬时异常，非站点下线）；curl 代理实测 200、<title>「UGC Best Practices | mod.io Documentation」与库内记录一致，URL 未变，保留官方链接"
     },
     {
       "id": "www-mini1-cn-picture-list",
@@ -3107,6 +3112,91 @@
       "bot_wall": false,
       "source": "T4",
       "added": "2026-12-07"
+    },
+    {
+      "id": "developers-mini1-cn-wiki-event-html",
+      "name": "迷你世界开发者脚本·事件系统 Event",
+      "url": "https://developers.mini1.cn/wiki/event.html",
+      "lang": "zh",
+      "platform": "mini_world",
+      "category": "tutorial",
+      "stage": null,
+      "license": null,
+      "summary": "官方脚本文档：世界/游戏/玩家/生物/方块/道具/特效/UI 等游戏事件的类型、接口参数与触发条件清单。",
+      "http_status": 200,
+      "verified_title": "事件系统 Event | 开发者脚本帮助文档",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T4",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "studio-miniworldgame-com-event-system",
+      "name": "迷你世界 Studio·事件系统",
+      "url": "https://studio.miniworldgame.com/wiki/Tutorials/Introduce/Network/EventSystem.html",
+      "lang": "zh",
+      "platform": "mini_world",
+      "category": "tutorial",
+      "stage": null,
+      "license": null,
+      "summary": "MiniStudio 官方教程：Connect/Disconnect 事件连接、wait 等待与嵌套回调的用法。",
+      "http_status": 200,
+      "verified_title": "事件系统 | 迷你世界 Studio",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T4",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "dev-wiki-mini1-cn-ugc-wiki-componentevent",
+      "name": "组件事件管理（UGC3.0 脚本 Wiki）",
+      "url": "https://dev-wiki.mini1.cn/ugc-wiki/apis/componentevent.html",
+      "lang": "zh",
+      "platform": "mini_world",
+      "category": "tutorial",
+      "stage": null,
+      "license": null,
+      "summary": "官方 UGC3.0 脚本 Wiki：ObjectEvent 组件事件监听、属性变化事件与 Lua 示例代码。",
+      "http_status": 200,
+      "verified_title": "迷你世界UGC3.0脚本Wiki",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T4",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "weixin-qq-com-cgi-bin-readtemplate-t-finder-appeal",
+      "name": "微信视频号原创声明功能使用条款",
+      "url": "https://weixin.qq.com/cgi-bin/readtemplate?t=finder_appeal",
+      "lang": "zh",
+      "platform": "channels",
+      "category": "policy",
+      "stage": null,
+      "license": "平台条款",
+      "summary": "微信官方原创声明条款：原创认定标准、禁止声明情形、用户权利义务与违约处理。",
+      "http_status": 200,
+      "verified_title": "微信视频号原创声明功能使用条款",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T6",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "www-100bt-com-act-xqchs-rule-html",
+      "name": "奥拉星×奥奇传说「星奇策划师」同人征集规则",
+      "url": "https://www.100bt.com/act/xqchs/rule.html",
+      "lang": "zh",
+      "platform": "aola_star",
+      "category": "creator_program",
+      "stage": null,
+      "license": null,
+      "summary": "百田官方同人征集规则：同人文/同人画体裁、原创要求、版权归属与署名使用条款。",
+      "http_status": 200,
+      "verified_title": "《奥拉星》&《奥奇传说》联合打造“星奇策划师”专题活动",
+      "verified_via": "direct",
+      "bot_wall": false,
+      "source": "T4",
+      "added": "2026-12-21"
     }
   ]
 }

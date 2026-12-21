@@ -141,6 +141,7 @@ UGC 创作者的痛点不是"缺工具"，而是三件事：
 | [奥拉星 H5（免下载网页版）](https://aola.100bt.com/h5) | 平台与官方文档 | — | 《奥拉星》HTML5 版入口，浏览器即点即玩，替代原 Flash 客户端。 |
 | [奥拉星 官方网站（百田/百奥游戏）](https://aola.100bt.com) | 平台与官方文档 | — | 广州百田《奥拉星》页游官方门户，含亚比大全、练级与秘籍心得栏目。 |
 | [奥拉星官网投稿说明](https://aola.100bt.com/zixun/167753.html) | 教程与学习路径 | — | 官方投稿指引：可投稿体裁、图文与视频投稿渠道、审核与采纳规则，长期维护。 |
+| [奥拉星×奥奇传说「星奇策划师」同人征集规则](https://www.100bt.com/act/xqchs/rule.html) | 创作者计划与变现 | — | 百田官方同人征集规则：同人文/同人画体裁、原创要求、版权归属与署名使用条款。 |
 | [奥拉星二周年同人创作大赛](https://www.100bt.com/alx/act/zt-znq2021) | 创作者计划与变现 | — | 官方同人创作大赛规则：原创与禁止盗用、投稿与评选方式、官方宣传使用权及作者永久署名权。 |
 | [奥拉星手游六周年「伊乐头像创作征集」](https://www.100bt.com/alx/320287/) | 创作者计划与变现 | — | 官方头像创作征集规则：原创与 AI 生成内容限制、入选作品知识产权归属说明。 |
 | [4399 奥拉星专区](https://www.4399.com/flash/35538.htm) | 社区与交流 | — | 4399 奥拉星专题，聚合小游戏、亚比大全、攻略秘籍与视频。 |
@@ -164,9 +165,12 @@ UGC 创作者的痛点不是"缺工具"，而是三件事：
 | [世界模块管理接口 World（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/world.html) | 教程与学习路径 | — | 官方脚本接口文档：World 模块的世界规则、地图标记、纹理与像素地图等管理接口的参数、返回值与 Lua 示例。 |
 | [基础学习案例（开发者脚本帮助文档）](https://developers.mini1.cn/wiki/newcom_play.html) | 教程与学习路径 | — | 官方脚本案例集：函数创建、事件注册、传送队友、储物箱存取与定时器等可复用代码示例。 |
 | [环境（天空盒）模块 Wiki（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/data_files/skybox.html) | 教程与学习路径 | — | 官方环境模块接口文档：重力设置、天气与天空盒控制、生物生成密度等世界规则调整接口及 Lua 示例。 |
+| [组件事件管理（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/apis/componentevent.html) | 教程与学习路径 | — | 官方 UGC3.0 脚本 Wiki：ObjectEvent 组件事件监听、属性变化事件与 Lua 示例代码。 |
 | [脚本是怎么运行的？（开发者脚本帮助文档）](https://developers.mini1.cn/wiki/getting-started.html) | 教程与学习路径 | — | 官方开发者脚本文档：Lua 基础、事件驱动机制与 Game.Start / Player.ClickBlock 等事件注册用法。 |
+| [迷你世界 Studio·事件系统](https://studio.miniworldgame.com/wiki/Tutorials/Introduce/Network/EventSystem.html) | 教程与学习路径 | — | MiniStudio 官方教程：Connect/Disconnect 事件连接、wait 等待与嵌套回调的用法。 |
 | [迷你世界 UGC3.0 脚本 Wiki 首页](https://dev-wiki.mini1.cn/ugc-wiki/) | 教程与学习路径 | — | 官方 UGC3.0 脚本 Wiki 索引：快速入门、MOD 与组件介绍、各模块管理接口、触发器事件与进阶指南全目录。 |
 | [迷你世界开发者学院：地图制作流程](https://dev-wiki.mini1.cn/courses/article/955) | 教程与学习路径 | — | 官方课程，从下载 PC 版、申请开发者到场景搭建/插件/触发器/商业化全流程教学。 |
+| [迷你世界开发者脚本·事件系统 Event](https://developers.mini1.cn/wiki/event.html) | 教程与学习路径 | — | 官方脚本文档：世界/游戏/玩家/生物/方块/道具/特效/UI 等游戏事件的类型、接口参数与触发条件清单。 |
 | [迷你世界 官方活动（创作赛事）](https://www.mini1.cn/news_list/activity.html) | 创作者计划与变现 | — | 官方活动集中入口：高校游戏创作挑战赛、绘画创作赛等创作赛事与激励公告。 |
 | [迷你世界商业化教程（海外站）](https://www.miniworldgame.com/zh-hant/news/46) | 创作者计划与变现 | — | 官方商业化指南：开发者权益与申请通道、开发者商店售卖、触发器广告与提现规则。 |
 | [迷你世界星启计划（创作者扶持）](https://activities.mini1.cn/fe/starPlan) | 创作者计划与变现 | — | 官方开发者扶持计划官网，提供现金扶持、孵化培育与流量曝光，报名成为创作者。 |
@@ -208,6 +212,7 @@ B站 / 抖音 / 小红书 / TikTok 的社区规则与 AIGC 标识要求——作
 | [bilibili 社区公约](https://member.bilibili.com/studio/convention?navhide=1) | 政策与合规 | — | B站社区公约与投稿规范，含自制/转载判定、创作声明与 AI 内容标识要求。 |
 | [TikTok Community Guidelines](https://www.tiktok.com/community-guidelines) | 政策与合规 | — | TikTok 社区规则，覆盖内容安全、未成年人保护、AI 生成内容与商业内容披露要求。 |
 | [小红书用户协议（含 AI 标识条款）](https://agree.xiaohongshu.com/h5/terms/ZXXY20220331001/-1) | 政策与合规 | — | 小红书用户协议，明确 AI 生成内容显式/隐式标识义务、内容授权范围与违规处置。 |
+| [微信视频号原创声明功能使用条款](https://weixin.qq.com/cgi-bin/readtemplate?t=finder_appeal) | 政策与合规 | — | 微信官方原创声明条款：原创认定标准、禁止声明情形、用户权利义务与违约处理。 |
 | [微信视频号运营规范](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=video) | 政策与合规 | — | 腾讯官方视频号运营规范：账号注册、内容红线、侵权与违规营销处置，视频号发稿必读。 |
 | [快手社区规范](https://www.kuaishou.com/norm) | 政策与合规 | — | 快手社区管理规范，另含直播、用户资料、评论与封面规范，短视频分发侧合规自查依据。 |
 | [抖音社区自律公约](https://www.douyin.com/rule/policy) | 政策与合规 | — | 抖音内容发布与平台治理规则（含未成年规范、违规分类与处置），创作者内容合规必读。 |
@@ -326,11 +331,11 @@ B站 / 抖音 / 小红书 / TikTok 的社区规则与 AIGC 标识要求——作
 ## 数据与统计
 
 <!-- STATS:BEGIN -->
-- 条目总数：**168**（收录时实测 HTTP 200：165）
-- 按平台：AI 工具链（跨平台） 34 · 生态横切面 31 · 蛋仔派对 20 · Roblox / 罗布乐思 20 · 元梦之星 17 · 迷你世界 17 · 发布与分发渠道 11 · 奥拉星 9 · 我的世界 9
-- 按类别：教程与学习路径 27 · 开源项目 25 · 社区与交流 18 · 平台与官方文档 17 · 政策与合规 17 · 素材与资源库 16 · 创作者计划与变现 14 · 美术与建模 10 · 数据与选品 9 · 编辑器与开发工具 9 · AI 提效工具 6
-- 数据文件：`data/catalog.json`（schema v1，更新于 2026-12-07）
-- 报告生成时间：2026-12-07
+- 条目总数：**173**（收录时实测 HTTP 200：170）
+- 按平台：AI 工具链（跨平台） 34 · 生态横切面 31 · 蛋仔派对 20 · 迷你世界 20 · Roblox / 罗布乐思 20 · 元梦之星 17 · 发布与分发渠道 12 · 奥拉星 10 · 我的世界 9
+- 按类别：教程与学习路径 30 · 开源项目 25 · 社区与交流 18 · 政策与合规 18 · 平台与官方文档 17 · 素材与资源库 16 · 创作者计划与变现 15 · 美术与建模 10 · 数据与选品 9 · 编辑器与开发工具 9 · AI 提效工具 6
+- 数据文件：`data/catalog.json`（schema v1，更新于 2026-12-21）
+- 报告生成时间：2026-12-21
 <!-- STATS:END -->
 
 ## 收录标准

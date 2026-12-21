@@ -6,6 +6,14 @@
 
 ### Changed
 
+- 2026-12-21 链接体检：173 条全量复测，153 ok / 9 反爬拦截（401/403/429）/ 6 条 DEAD；6 条 DEAD 经 curl 复核均为 TLS 握手瞬时异常或已知反爬盾误报、非站点下线，无真实死链、无链接更新、无移除，均补 `verify_note` 留档：
+  - `create-roblox-com-talent`：curl -L 301 至 devforum.roblox.com/c/collaboration/81、代理实测 200，联网搜索确认仍为官方 Talent Hub 入口，URL 未变。
+  - `docs-neoforged-net-docs-resources`：curl 代理 -L 实测 200、title 与库内一致，URL 未变。
+  - `github-com-kohya-ss-sd-scripts`：curl 直连实测 200、title 一致，URL 未变。
+  - `trends-google-com-trends`：curl 代理实测 200、title 一致，URL 未变。
+  - `unsplash-com-license`：curl 直连/代理均 401 反爬盾（bot_wall=true 已知），非下线，URL 未变。
+  - `docs-mod-io-unity-ugc-best-practices`：curl 代理实测 200、title 一致，URL 未变。
+
 - 2026-12-07：`create-roblox-com-docs-production-monetization-developer-exc` 链接复核 create.roblox.com → create.roblox.com（URL 未变），周体检 DEAD 实为 `SSL UNEXPECTED_EOF_WHILE_READING` TLS 握手瞬时异常、非站点下线；curl 直连实测 200，保留官方 URL 并补 `verify_note`。
 - 2026-12-07：`mod-io` 链接复核 mod.io → mod.io（URL 未变），同上 TLS 误报；本机直连不可达但代理实测 200、`<title>`「Cross Platform Mod Support for Games - mod.io」与库内记录一致，保留官方 URL 并补 `verify_note`。
 
@@ -18,6 +26,14 @@
 - 目录条目数由 147 调整为 **145**。
 
 ### Added
+
+- **2026-12-21 周维护新增 5 条**（全部本机 curl 直连实测 200，`<title>` 取页面原文，访问日期 2026-12-21；覆盖 mini_world / channels / aola_star 三个薄弱平台，与既有条目 URL 均不重复）：
+  - `developers-mini1-cn-wiki-event-html` — 迷你世界开发者脚本·事件系统 Event（世界/游戏/玩家/生物/方块/道具/特效/UI 事件接口清单），`https://developers.mini1.cn/wiki/event.html`。
+  - `studio-miniworldgame-com-event-system` — 迷你世界 Studio 事件系统官方教程（Connect/Disconnect/wait），`https://studio.miniworldgame.com/wiki/Tutorials/Introduce/Network/EventSystem.html`。
+  - `dev-wiki-mini1-cn-ugc-wiki-componentevent` — UGC3.0 脚本 Wiki 组件事件管理（ObjectEvent 监听与 Lua 示例），`https://dev-wiki.mini1.cn/ugc-wiki/apis/componentevent.html`。
+  - `weixin-qq-com-cgi-bin-readtemplate-t-finder-appeal` — 微信视频号原创声明功能使用条款（原创认定与禁止情形），`https://weixin.qq.com/cgi-bin/readtemplate?t=finder_appeal`。
+  - `www-100bt-com-act-xqchs-rule-html` — 奥拉星×奥奇传说「星奇策划师」同人征集规则（原创/版权归属/署名），`https://www.100bt.com/act/xqchs/rule.html`。
+  - 剔除不合格候选：`support.weixin.qq.com` 原创声明使用须知（HTTP 200 但无 `<title>`，纯 JS 壳）、`support.weixin.qq.com` 创作者权益指南（无 `<title>`）、`www.100bt.com/alx/291068/`（活动已结束多年、正文含大量占位模板文字）。
 
 - **2026-12-07 周维护新增 4 条**（全部本机 curl 直连实测 200，`<title>` 取页面原文，访问日期 2026-12-07；聚焦 mini_world 薄弱平台的官方开发文档，与既有条目 URL 均不重复）：
   - `dev-wiki-mini1-cn-ugc-wiki` — 迷你世界 UGC3.0 脚本 Wiki 首页（全模块接口索引），`https://dev-wiki.mini1.cn/ugc-wiki/`。此前 dev-wiki 仅 SPA 壳页不可复核，本次发现 `ugc-wiki/` 静态子站有真 title 与完整正文，可靠性已验证。
