@@ -6,6 +6,9 @@
 
 ### Changed
 
+- 2026-12-28 链接体检：173 条全量复测，162 ok / 10 反爬拦截（401/403/429）/ 1 DEAD。该 DEAD 经 curl 直连与代理复核确认为真实下线，已移除并留档：
+  - `www-chuapp-com-mobile-289687-html`（《元梦之星》：派对游戏UGC的未来 - 触乐）：`https://www.chuapp.com/mobile/289687.html` 直连/代理均返回 502 ConnectRefused（`<title>ConnectRefused`）， Chuapp 全站（首页及其他文章 URL）同样 502、HTTP 明文亦 502，阿里云 WAF 回源拒绝；联网搜索未找到可长期复核的官方替代 URL（仅第三方搜索快照），故移除并记录原因。目录条目数由 173 调整为 **177**（新增 5 / 移除 1）。
+
 - 2026-12-21 链接体检：173 条全量复测，153 ok / 9 反爬拦截（401/403/429）/ 6 条 DEAD；6 条 DEAD 经 curl 复核均为 TLS 握手瞬时异常或已知反爬盾误报、非站点下线，无真实死链、无链接更新、无移除，均补 `verify_note` 留档：
   - `create-roblox-com-talent`：curl -L 301 至 devforum.roblox.com/c/collaboration/81、代理实测 200，联网搜索确认仍为官方 Talent Hub 入口，URL 未变。
   - `docs-neoforged-net-docs-resources`：curl 代理 -L 实测 200、title 与库内一致，URL 未变。
@@ -26,6 +29,14 @@
 - 目录条目数由 147 调整为 **145**。
 
 ### Added
+
+- **2026-12-28 周维护新增 5 条**（全部本机 curl 直连实测 HTTP 200，`<title>` 取页面原文，访问日期 2026-12-28；覆盖 mini_world / channels / aola_star 三个薄弱平台，id 与 URL 均不重复）：
+  - `dev-wiki-mini1-cn-ugc-wiki-apis-triggerevent` — 触发器事件管理（UGC3.0 脚本 Wiki），`https://dev-wiki.mini1.cn/ugc-wiki/apis/triggerevent.html`，实测标题「迷你世界UGC3.0脚本Wiki」。
+  - `dev-wiki-mini1-cn-ugc-wiki-apis-global` — 内置枚举库（UGC3.0 脚本 Wiki），`https://dev-wiki.mini1.cn/ugc-wiki/apis/global.html`，实测标题「内置枚举库 | 迷你世界UGC3.0脚本Wiki」。
+  - `studio-miniworldgame-com-network-introduction` — 迷你世界 Studio·网络通信介绍，`https://studio.miniworldgame.com/wiki/Tutorials/Introduce/Network/NetworkIntroduction.html`，实测标题「Studio网络通信介绍 | 迷你世界 Studio」。
+  - `developers-weixin-qq-com-doc-channel-management` — 微信开放文档·视频号助手，`https://developers.weixin.qq.com/doc/oplatform/developers/product/channel/channel_management.html`，实测标题「视频号助手 - 微信开放文档 / 开放平台-开发者平台-平台指南 / 操作指南 / 业务管理 / 视频号助手」。
+  - `qq-100bt-com-official-officialdes-jsp` — 百田圈圈工作室说明，`https://qq.100bt.com/official/officialDes.jsp`，实测标题「圈圈工作室_百田圈圈_百田网」。
+- 2026-12-28 剔除不合格候选：`support.weixin.qq.com` 长视频原创发表活动规则与特效分成计划手册（200 但无 `<title>`、纯 JS 壳「请启用 JavaScript 以继续使用本页面」）、`channels.weixin.qq.com/mcn/login`（返回 JSON 网络错误）、`www.bilibili.com/read/cv54002393` 奥拉星页游创作者招募（200 但无 `<title>`、空正文 JS 壳）。
 
 - **2026-12-21 周维护新增 5 条**（全部本机 curl 直连实测 200，`<title>` 取页面原文，访问日期 2026-12-21；覆盖 mini_world / channels / aola_star 三个薄弱平台，与既有条目 URL 均不重复）：
   - `developers-mini1-cn-wiki-event-html` — 迷你世界开发者脚本·事件系统 Event（世界/游戏/玩家/生物/方块/道具/特效/UI 事件接口清单），`https://developers.mini1.cn/wiki/event.html`。
