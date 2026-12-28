@@ -126,7 +126,6 @@ UGC 创作者的痛点不是"缺工具"，而是三件事：
 | [元梦之星地图制作指南 - TapTap](https://www.taptap.cn/app/383413/strategy/entity-collection/226063) | 教程与学习路径 | — | TapTap官方攻略合集，手把手教元件使用、场景搭建与地图发布流程。 |
 | [开星造梦！《元梦之星》地图编辑器介绍（4399）](https://a.4399.cn/gl/41658965_267393.html) | 教程与学习路径 | — | 4399攻略页转载的编辑器介绍，面向手机端玩家讲解造梦空间基础操作。 |
 | [《元梦之星》UGC创作者征集 - 腾讯游戏创作者平台](https://topd.tencent.com/activity/detail/818) | 创作者计划与变现 | — | 腾讯游戏官方创作者平台上的元梦之星UGC征集活动，面向地图与内容创作者。 |
-| [《元梦之星》：派对游戏UGC的未来 - 触乐](https://www.chuapp.com/mobile/289687.html) | 创作者计划与变现 | — | 深度解读造梦计划的三层创作者扶持（超级Offer/收益/平台）与职业化路径。 |
 | [既是玩家也是创作者，《元梦之星》用「造梦」铸就未来 - 游戏陀螺](https://www.youxituoluo.com/531609.html) | 创作者计划与变现 | — | 解析10亿造梦计划、首赛季4330万激励、模组社区与联手创作机制。 |
 | [元梦之星造梦局 官方创作UP主页（bilibili）](https://space.bilibili.com/3546586778962030) | 社区与交流 | — | 官方造梦局B站账号，发布造梦师专访、编辑器教程与创作赛事动态。 |
 
@@ -144,6 +143,7 @@ UGC 创作者的痛点不是"缺工具"，而是三件事：
 | [奥拉星×奥奇传说「星奇策划师」同人征集规则](https://www.100bt.com/act/xqchs/rule.html) | 创作者计划与变现 | — | 百田官方同人征集规则：同人文/同人画体裁、原创要求、版权归属与署名使用条款。 |
 | [奥拉星二周年同人创作大赛](https://www.100bt.com/alx/act/zt-znq2021) | 创作者计划与变现 | — | 官方同人创作大赛规则：原创与禁止盗用、投稿与评选方式、官方宣传使用权及作者永久署名权。 |
 | [奥拉星手游六周年「伊乐头像创作征集」](https://www.100bt.com/alx/320287/) | 创作者计划与变现 | — | 官方头像创作征集规则：原创与 AI 生成内容限制、入选作品知识产权归属说明。 |
+| [百田圈圈工作室说明](https://qq.100bt.com/official/officialDes.jsp) | 创作者计划与变现 | — | 百田官方创作者工作室规则：原创作品要求、圈币激励、加入与创建流程及常见问题。 |
 | [4399 奥拉星专区](https://www.4399.com/flash/35538.htm) | 社区与交流 | — | 4399 奥拉星专题，聚合小游戏、亚比大全、攻略秘籍与视频。 |
 | [奥拉星 TapTap 官方页](https://www.taptap.cn/app/84327) | 社区与交流 | — | 奥拉星手游 TapTap 官方下载与社区页，含攻略、评价与版本更新记录。 |
 | [奥拉星 投稿专区](https://aola.100bt.com/tougaocenter.html) | 社区与交流 | — | 官方创作投稿入口，接收亚比手绘、鼠绘、四格漫画与原创亚比等玩家同人作品。 |
@@ -163,11 +163,14 @@ UGC 创作者的痛点不是"缺工具"，而是三件事：
 | [Mini World: CREATA 官方 Wiki（国际版）](https://wiki.miniworldgame.com/) | 教程与学习路径 | — | 迷你世界国际版官方 Wiki 首页，汇总开发者中心、地图编辑与玩法创作文档入口。 |
 | [Script Page（Mini World CREATA Wiki）](https://wiki.miniworldgame.com/developer_center:developer_editor:script) | 教程与学习路径 | — | 官方 CREATA Wiki 脚本页：Lua 课程、API 事件与类、血条与 UI 动效等实操教程索引。 |
 | [世界模块管理接口 World（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/world.html) | 教程与学习路径 | — | 官方脚本接口文档：World 模块的世界规则、地图标记、纹理与像素地图等管理接口的参数、返回值与 Lua 示例。 |
+| [内置枚举库（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/apis/global.html) | 教程与学习路径 | — | 官方 UGC3.0 脚本 Wiki：WorldType/MobType/TriggerEvent 等内置枚举与 Lua 原生数据类型对照。 |
 | [基础学习案例（开发者脚本帮助文档）](https://developers.mini1.cn/wiki/newcom_play.html) | 教程与学习路径 | — | 官方脚本案例集：函数创建、事件注册、传送队友、储物箱存取与定时器等可复用代码示例。 |
 | [环境（天空盒）模块 Wiki（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/data_files/skybox.html) | 教程与学习路径 | — | 官方环境模块接口文档：重力设置、天气与天空盒控制、生物生成密度等世界规则调整接口及 Lua 示例。 |
 | [组件事件管理（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/apis/componentevent.html) | 教程与学习路径 | — | 官方 UGC3.0 脚本 Wiki：ObjectEvent 组件事件监听、属性变化事件与 Lua 示例代码。 |
 | [脚本是怎么运行的？（开发者脚本帮助文档）](https://developers.mini1.cn/wiki/getting-started.html) | 教程与学习路径 | — | 官方开发者脚本文档：Lua 基础、事件驱动机制与 Game.Start / Player.ClickBlock 等事件注册用法。 |
+| [触发器事件管理（UGC3.0 脚本 Wiki）](https://dev-wiki.mini1.cn/ugc-wiki/apis/triggerevent.html) | 教程与学习路径 | — | 官方 UGC3.0 脚本 Wiki：AddTriggerEvent 监听器、CurEventParam 字段与游戏/玩家/方块事件清单。 |
 | [迷你世界 Studio·事件系统](https://studio.miniworldgame.com/wiki/Tutorials/Introduce/Network/EventSystem.html) | 教程与学习路径 | — | MiniStudio 官方教程：Connect/Disconnect 事件连接、wait 等待与嵌套回调的用法。 |
+| [迷你世界 Studio·网络通信介绍](https://studio.miniworldgame.com/wiki/Tutorials/Introduce/Network/NetworkIntroduction.html) | 教程与学习路径 | — | MiniStudio 官方教程：客户端与服务端通信模型、网络对象与多人协作运行机制。 |
 | [迷你世界 UGC3.0 脚本 Wiki 首页](https://dev-wiki.mini1.cn/ugc-wiki/) | 教程与学习路径 | — | 官方 UGC3.0 脚本 Wiki 索引：快速入门、MOD 与组件介绍、各模块管理接口、触发器事件与进阶指南全目录。 |
 | [迷你世界开发者学院：地图制作流程](https://dev-wiki.mini1.cn/courses/article/955) | 教程与学习路径 | — | 官方课程，从下载 PC 版、申请开发者到场景搭建/插件/触发器/商业化全流程教学。 |
 | [迷你世界开发者脚本·事件系统 Event](https://developers.mini1.cn/wiki/event.html) | 教程与学习路径 | — | 官方脚本文档：世界/游戏/玩家/生物/方块/道具/特效/UI 等游戏事件的类型、接口参数与触发条件清单。 |
@@ -205,6 +208,7 @@ B站 / 抖音 / 小红书 / TikTok 的社区规则与 AIGC 标识要求——作
 | 名称 | 类别 | 工序 | 说明 |
 | --- | --- | --- | --- |
 | [小红书创作服务平台](https://creator.xiaohongshu.com/) | 平台与官方文档 | — | 小红书官方创作者后台入口：笔记发布、创作灵感与数据复盘，需登录使用。 |
+| [微信开放文档·视频号助手](https://developers.weixin.qq.com/doc/oplatform/developers/product/channel/channel_management.html) | 平台与官方文档 | — | 微信官方文档：视频号助手基础信息、开放能力列表、授权关系与消息推送配置。 |
 | [抖音创作者中心](https://creator.douyin.com/) | 平台与官方文档 | — | 抖音官方创作者后台入口：作品管理、数据看板与创作权益，需登录使用。 |
 | [视频号助手](https://channels.weixin.qq.com/) | 平台与官方文档 | — | 微信视频号官方创作者后台：内容管理、直播推流、数据中心与变现权益，需登录使用。 |
 | [微信视频号·如何制作上传视频号特效？](https://findeross.weixin.qq.com/cgi-bin/mmfindernodelivecrmwebbroker-bin/helper-center/pages/AXHPeGAsBuaaRs1G) | 教程与学习路径 | — | 官方规则中心：特效模板制作与上传入口，指向视频号特效开放平台指南及特效审核规则。 |
@@ -331,11 +335,11 @@ B站 / 抖音 / 小红书 / TikTok 的社区规则与 AIGC 标识要求——作
 ## 数据与统计
 
 <!-- STATS:BEGIN -->
-- 条目总数：**173**（收录时实测 HTTP 200：170）
-- 按平台：AI 工具链（跨平台） 34 · 生态横切面 31 · 蛋仔派对 20 · 迷你世界 20 · Roblox / 罗布乐思 20 · 元梦之星 17 · 发布与分发渠道 12 · 奥拉星 10 · 我的世界 9
-- 按类别：教程与学习路径 30 · 开源项目 25 · 社区与交流 18 · 政策与合规 18 · 平台与官方文档 17 · 素材与资源库 16 · 创作者计划与变现 15 · 美术与建模 10 · 数据与选品 9 · 编辑器与开发工具 9 · AI 提效工具 6
-- 数据文件：`data/catalog.json`（schema v1，更新于 2026-12-21）
-- 报告生成时间：2026-12-21
+- 条目总数：**177**（收录时实测 HTTP 200：174）
+- 按平台：AI 工具链（跨平台） 34 · 生态横切面 31 · 迷你世界 23 · 蛋仔派对 20 · Roblox / 罗布乐思 20 · 元梦之星 16 · 发布与分发渠道 13 · 奥拉星 11 · 我的世界 9
+- 按类别：教程与学习路径 33 · 开源项目 25 · 社区与交流 18 · 平台与官方文档 18 · 政策与合规 18 · 素材与资源库 16 · 创作者计划与变现 15 · 美术与建模 10 · 数据与选品 9 · 编辑器与开发工具 9 · AI 提效工具 6
+- 数据文件：`data/catalog.json`（schema v1，更新于 2026-12-28）
+- 报告生成时间：2026-12-28
 <!-- STATS:END -->
 
 ## 收录标准
